@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Smart Industrial Energy AI – AI-Based Smart Energy Management and Predictive Maintenance System
 
 A complete, futuristic industrial AI monitoring, anomaly detection, and predictive maintenance platform built with:
@@ -129,3 +130,6 @@ Place the downloaded `skab_model_bundle.pkl` file into the `models/` directory:
 models/skab_model_bundle.pkl
 ```
 *(A starter bundle is already provided in `models/skab_model_bundle.pkl` so you can launch and test immediately).*
+=======
+# gen-ai-model
+>>>>>>> 2a439a7893c722de5dd1e88208ad94b19fd4f7ea
